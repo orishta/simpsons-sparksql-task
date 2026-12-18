@@ -1,4 +1,4 @@
-<img width="850" height="672" alt="image" src="https://github.com/user-attachments/assets/a02bd881-b76e-4cf8-8cdd-2875685f1ee8" /># Big Data Course — SparkSQL & Jupyter Exercise
+# Big Data Course — SparkSQL & Jupyter Exercise
 
 **Submitted by:**    Ori 
 **Notebook:** [`simpsons_sparksql.ipynb`](./simpsons_sparksql.ipynb)
