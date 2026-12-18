@@ -20,3 +20,4 @@ The following CSV files were loaded into Spark DataFrames and registered as temp
 4. **Seasons Ranked by IMDB Rating:** Aggregate `episodes_table` by season to show season number, episode count, and average IMDB rating sorted from highest to lowest across all seasons.
 5. **Custom Question : Mentions of Haifa:** Join `lines_table` and `episodes_table` to find when `"Haifa"` was mentioned in the series, along with the episode details, character, and full quote.
 <img width="600" height="338" alt="I didn’t expect to find Haifa " src="https://github.com/user-attachments/assets/c7f04c60-6428-4c4d-92f3-592bf13f9267" />
+(btw I didn’t expect to find Haifa in a Simpsons dataset)
