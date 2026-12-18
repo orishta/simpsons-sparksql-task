@@ -1,6 +1,6 @@
 # Big Data Course — SparkSQL & Jupyter Exercise
 
-**Submitted by:** ori 
+**Submitted by:**    Ori 
 **Notebook:** [`simpsons_sparksql.ipynb`](./simpsons_sparksql.ipynb)
 
 ## Overview
